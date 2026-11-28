@@ -1,9 +1,0 @@
-settings:
-  default-lobby: main
-  automatic-overworld-protection: true
-  worldedit-integration: true
-  join-teleport: true
-  join-message: true
-
-# Lobbies are stored in lobbies.yml
-# This file is for general settings
